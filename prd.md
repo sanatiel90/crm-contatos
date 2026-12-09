@@ -9,15 +9,16 @@ Um CRM simples para organizar contatos e oportunidades de negócio em um só lug
 - [x] Cadastro e listagem de contatos
 - [ ] Funil com etapas: novo, em contato, proposta, cliente
 - [x] Anotações por contato
-- [ ] Login de administrador
+- [x] Login de administrador
+- [x] Usuários com cadastro, aprovação pelo administrador e papéis (admin e usuário)
 - [ ] Follow-up gerado por IA
 - [ ] Painel com os números do funil
 - [ ] Publicação na internet
 
 ## O que NÃO entra na primeira versão
 
-- Vários usuários ou equipes (só existe um administrador)
-- Permissões e níveis de acesso
+- Equipes, ou papéis além de admin e usuário
+- Recusar, excluir usuários ou recuperar senha
 - Envio automático de e-mail ou WhatsApp (a IA só sugere o texto)
 - Integração com outros sistemas (agenda, planilhas, redes sociais)
 - Importar ou exportar contatos

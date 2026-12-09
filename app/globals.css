@@ -129,3 +129,42 @@ h2 { font-weight: 800; font-size: 22px; margin: 0 0 20px; }
   resize: vertical;
 }
 .campo textarea:focus { outline: 2px solid var(--destaque); outline-offset: 1px; }
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding-bottom: 16px;
+  margin-bottom: 32px;
+  border-bottom: 1px solid var(--borda);
+}
+.navbar-links { display: flex; gap: 8px; }
+.navbar-link {
+  font-size: 16px;
+  font-weight: 700;
+  padding: 8px 16px;
+  color: var(--texto-apoio);
+  text-decoration: none;
+  border: 1px solid transparent;
+  border-radius: var(--raio);
+}
+.navbar-link:hover { color: var(--texto); }
+.navbar-link.ativo { color: var(--destaque); border-color: var(--borda); background: var(--superficie); }
+.acao-usuario { display: flex; align-items: center; gap: 12px; }
+.botao-sair {
+  font: inherit;
+  font-size: 16px;
+  font-weight: 700;
+  padding: 8px 20px;
+  color: var(--texto);
+  background: var(--superficie);
+  border: 1px solid var(--borda);
+  border-radius: var(--raio);
+  cursor: pointer;
+}
+.botao-sair:hover { border-color: var(--destaque); color: var(--destaque); }
+.pagina-login { max-width: 480px; }
+
+.link { color: var(--destaque); font-weight: 700; text-decoration: none; }
+.link:hover { color: var(--destaque-hover); text-decoration: underline; }

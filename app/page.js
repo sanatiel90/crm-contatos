@@ -1,4 +1,7 @@
+import { redirect } from "next/navigation";
 import { supabase } from "../lib/supabase";
+import { lerSessao } from "../lib/sessao";
+import Navbar from "./navbar";
 import FormContato from "./form-contato";
 import FormAnotacao from "./form-anotacao";
 
@@ -13,6 +16,10 @@ const formatarData = new Intl.DateTimeFormat("pt-BR", {
 });
 
 export default async function Home() {
+  // Sem login, não lê nada do banco.
+  const sessao = await lerSessao();
+  if (!sessao) redirect("/login");
+
   const { data: contatos, error } = await supabase
     .from("contatos")
     .select("id, nome, email, telefone, etapa")
@@ -31,6 +38,7 @@ export default async function Home() {
 
   return (
     <main className="pagina">
+      <Navbar ativa="contatos" papel={sessao.papel} />
       <h1>Contatos</h1>
 
       <section className="cartao">
