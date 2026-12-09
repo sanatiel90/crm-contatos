@@ -6,9 +6,9 @@ Um CRM simples para organizar contatos e oportunidades de negócio em um só lug
 
 ## Funcionalidades da primeira versão
 
-- [ ] Cadastro e listagem de contatos
+- [x] Cadastro e listagem de contatos
 - [ ] Funil com etapas: novo, em contato, proposta, cliente
-- [ ] Anotações por contato
+- [x] Anotações por contato
 - [ ] Login de administrador
 - [ ] Follow-up gerado por IA
 - [ ] Painel com os números do funil
