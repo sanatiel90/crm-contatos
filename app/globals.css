@@ -1,0 +1,23 @@
+:root {
+  --fundo: #fafaf7;
+  --superficie: #ffffff;
+  --borda: #e6e4de;
+  --texto: #17181c;
+  --texto-apoio: #6b6e76;
+  --destaque: #1d4ed8;
+  --destaque-hover: #1e40af;
+  --raio: 10px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--fundo);
+  color: var(--texto);
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+h1 { font-weight: 800; }
