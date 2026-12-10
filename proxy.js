@@ -12,5 +12,5 @@ export function proxy(request) {
 
 // Não barra login, cadastro nem arquivos internos do Next (CSS, JS, fontes, ícone).
 export const config = {
-  matcher: ["/((?!login|register|_next/static|_next/image|favicon.ico).*)"],
+  matcher: ["/((?!(?:login|register)(?:/|$)|_next/static|_next/image|favicon.ico).*)"],
 };
